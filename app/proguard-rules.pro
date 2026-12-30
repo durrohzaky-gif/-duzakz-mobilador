@@ -1,0 +1,3 @@
+-keep class com.duzakz.mobilador.OverlayService { *; }
+-keep class com.duzakz.mobilador.MainActivity { *; }
+-dontwarn kotlin.**
